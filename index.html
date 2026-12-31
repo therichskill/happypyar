@@ -1,0 +1,18 @@
+<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Tum tak ka safar</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<canvas id="c"></canvas><div id="hud"></div><div id="pop"></div>
+<div class="p" id="make"><h1>Tum tak ka safar 🚗</h1><p>Apne partner ke liye gift banao</p>
+<select id="g"><option value="f">Gift ladki (female) ke liye</option><option value="m">Gift ladke (male) ke liye</option></select>
+<input id="to" maxlength="20" placeholder="Partner ka naam"><input id="fr" maxlength="20" placeholder="Aapka naam">
+<textarea id="w" maxlength="150" rows="2" placeholder="Aapki wish"></textarea>
+<input id="base" placeholder="Aapki site ka link: https://naam.github.io/repo/"><button id="mk">Link aur QR banao</button><input id="ln" readonly hidden><button id="cp" class="a" hidden>Link copy karo</button><button id="pv" class="a" hidden>Khud khel ke dekho</button><button id="sh" hidden>Kisi ko bhi bhejo 📤</button><div id="qr"></div></div>
+<div class="p" id="gift"><h1>A gift for you</h1><p>Kholne ke liye dabao</p><button id="box">🎁</button></div>
+<div class="p" id="start"><h1 id="hi"></h1><p>Raaste mein 12 mushkilein hain. Gaadi chalao aur har mushkil paar karke mujh tak pahuncho.</p><button id="go">Safar shuru karo</button></div>
+<div class="p" id="ask"><h1 id="qt"></h1><p id="qd"></p><div id="op"></div></div>
+<div id="bub" hidden></div><div id="pad"><span><button id="L">◀</button> <button id="R">▶</button></span><span><button id="B" class="a">🛑</button> <button id="G">⛽</button></span></div>
+<div id="end"><h1>Happy New Year 2027</h1><p id="wish"></p><p><b id="sig"></b></p><button id="ty">Thank you ❤️</button> <button id="again" class="a">Apna gift banao 🎁</button></div>
+<audio id="song" src="song.mp3" loop preload="auto"></audio>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="game.js"></script></body></html>
